@@ -1,71 +1,59 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Edwardytb
-==================================================================================================================================
+# ¡Hola, soy `edwardytb`! 👋
 
-Addon Maker de Minecraft Bedrock y Owner de Advaria Studio
+[🇺🇸 English](README.md) | 🇪🇸 Español
+
+**Addon Maker de Minecraft Bedrock y Owner de Advaria Studio**
 
 Hago add-ons para Minecraft Bedrock, configuro servidores Java y Bedrock, y creo herramientas web para creadores y servidores.
 
-Advaria Studio CurseForge YouTube
+[![Advaria Studio](https://img.shields.io/badge/Advaria%20Studio-Web-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://advaria-studios.web.app)
+[![CurseForge](https://img.shields.io/badge/CurseForge-Add--Ons-1F2937?style=for-the-badge&logo=curseforge&logoColor=F16436)](https://www.curseforge.com/members/advaria_studio/projects)
+[![YouTube](https://img.shields.io/badge/YouTube-edwardytb-1F2937?style=for-the-badge&logo=youtube&logoColor=FF0000)](https://youtube.com/@edwardytb)
+[![Seguidores en GitHub](https://img.shields.io/github/followers/edwardytb?label=Seguidores&style=for-the-badge&color=7C3AED&labelColor=161B22&logo=github&logoColor=white)](https://github.com/edwardytb)
 
-🧩 Lo que hago
+---
 
-Add-ons para Creadores y Studios: Hago add-ons de Bedrock a medida para creadores de contenido, otros studios y proyectos externos.
+## 🧩 Lo que hago
 
-Servidores Java y Bedrock: Configuración de networks, cross-play con Geyser/Floodgate y armado de modalidades.
+* **Add-ons para Creadores y Studios:** Hago add-ons de Bedrock a medida para creadores de contenido, otros studios y proyectos externos.
+* **Servidores Java y Bedrock:** Configuración de networks, cross-play con Geyser/Floodgate y armado de modalidades.
+* **Advaria Studio (*"Del pueblo y para el pueblo"*):** Owner y desarrollador detrás de eventos, add-ons y proyectos para Bedrock.
+* **Herramientas Web:** Páginas útiles para dueños de servidores como [Geyser_menus](https://github.com/edwardytb/Geyser_menus) y [custom_skulls](https://github.com/edwardytb/custom_skulls).
 
-Advaria Studio ("Del pueblo y para el pueblo"): Owner y desarrollador detrás de eventos, add-ons y proyectos para Bedrock.
+---
 
-Herramientas Web: Páginas útiles para dueños de servidores como Geyser\_menus y custom\_skulls.
-
-🛠️ Lenguajes que manejo
+## 🛠️ Lenguajes que manejo
 
 Aún estoy estudiando, así que todavía no domino ninguno al 100%, pero estos son los que manejo en mis proyectos:
 
-HTML5 CSS3 JavaScript Node.js Java Python JSON
+![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
+![JSON](https://img.shields.io/badge/JSON-161B22?style=for-the-badge&logo=json&logoColor=A855F7)
+![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
 
-📚 Aprendiendo actualmente
+### 📚 Aprendiendo actualmente
 
-PHP MySQL
+![PHP](https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=777BB4)
+![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![Firebase](https://img.shields.io/badge/Firebase-161B22?style=for-the-badge&logo=firebase&logoColor=FFCA28)
 
-🚀 Proyectos y Enlaces
+---
 
-Web de Advaria Studio: advaria-studios.web.app
+## 🚀 Proyectos y Enlaces
 
-Add-Ons en CurseForge: curseforge.com/members/advaria\_studio
+* **Web de Advaria Studio:** [advaria-studios.web.app](https://advaria-studios.web.app)
+* **Add-Ons en CurseForge:** [curseforge.com/members/advaria_studio](https://www.curseforge.com/members/advaria_studio/projects)
+* **Herramientas Geyser:** [Geyser_menus](https://github.com/edwardytb/Geyser_menus) · [custom_skulls](https://github.com/edwardytb/custom_skulls)
 
-Herramientas Geyser: Geyser\_menus · custom\_skulls
+---
 
-📬 Contacto
+## 📬 Contacto
 
-Discord personal: edwardytb
-
-YouTube: youtube.com/@edwardytb
-
-WhatsApp de Advaria Studio: wa.me/50251033027
-
-Advaria Studio: advaria-studios.web.app · CurseForge
-
-* 🌍  I'm based in zz
-* 🖥️  See my portfolio at [z](http://z)
-* ✉️  You can contact me at [z](mailto:z)
-* 🚀  I'm currently working on [z](http://z)
-* 🧠  I'm currently learning z
-* 👥  I'm looking to collaborate on z
-* 💬  Ask me about z
-
-<p align="left">
-<a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" alt="PHP" title="PHP" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://www.sublimetext.com/index2" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sublimetext-colored.svg" alt="Sublime Text" title="Sublime Text" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://filebase.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/filebase-colored.svg" alt="Filebase" title="Filebase" width="36" height="36" /></a>
-</p>
-
-### Socials
-
-<p align="left"> <a href="https://www.github.com/s" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.dev.to/s" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" width="32" height="32" alt="DEV" title="DEV" /> </picture> </a> <a href="https://www.youtube.com/@s" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" alt="YouTube" title="YouTube" /> </picture> </a> <a href="https://discord.com/users/s" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" alt="Discord" title="Discord" /> </picture> </a> <a href="https://s" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/rss-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/rss.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/rss.svg" width="32" height="32" alt="RSS" title="RSS" /> </picture> </a></p>
-<a href="https://www.github.com/s" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/s?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
-### Badges
-
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/s"><img src="https://github-readme-stats.vercel.app/api?username=s&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="s's GitHub stats" /></a>
-
-<a href="https://github.com/s" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=s&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+* **Discord personal:** `edwardytb`
+* **YouTube:** [youtube.com/@edwardytb](https://youtube.com/@edwardytb)
+* **WhatsApp de Advaria Studio:** [wa.me/50251033027](https://wa.me/50251033027)
+* **Advaria Studio:** [advaria-studios.web.app](https://advaria-studios.web.app) · [CurseForge](https://www.curseforge.com/members/advaria_studio/projects)
