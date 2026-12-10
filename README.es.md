@@ -1,4 +1,4 @@
-# ¡Hola, soy `edwardytb`! 👋
+# ¡Hola, soy Edward (`edwardytb`)! 👋
 
 [🇺🇸 English](README.md) | 🇪🇸 Español
 
@@ -35,8 +35,10 @@ Aún estoy estudiando, así que todavía no domino ninguno al 100%, pero estos s
 
 ### 📚 Aprendiendo actualmente
 
+![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
 ![PHP](https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=777BB4)
 ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![Firebase](https://img.shields.io/badge/Firebase-161B22?style=for-the-badge&logo=firebase&logoColor=FFCA28)
 
 ---
 
@@ -52,5 +54,5 @@ Aún estoy estudiando, así que todavía no domino ninguno al 100%, pero estos s
 
 * **Discord personal:** `edwardytb`
 * **YouTube:** [youtube.com/@edwardytb](https://youtube.com/@edwardytb)
-* **WhatsApp de Advaria Studio:** [wa.me/50251033027](https://wa.me/50251033027)
+* **Advaria Studio WhatsApp:** [wa.me/50251033027](https://wa.me/50251033027)
 * **Advaria Studio:** [advaria-studios.web.app](https://advaria-studios.web.app) · [CurseForge](https://www.curseforge.com/members/advaria_studio/projects)
