@@ -1,4 +1,4 @@
-# ¡Hola, soy Edward (`edwardytb`)! ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
+# ¡Hola, soy `edwardytb`! 👋
 
 [🇺🇸 English](README.md) | 🇪🇸 Español
 
@@ -39,6 +39,19 @@ Aún estoy estudiando, así que todavía no domino ninguno al 100%, pero estos s
 ![PHP](https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=777BB4)
 ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
 ![Firebase](https://img.shields.io/badge/Firebase-161B22?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+
+---
+
+## 📊 Estadísticas en GitHub
+
+<div align="center">
+  <a href="https://github.com/edwardytb">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=edwardytb&show_icons=true&hide_border=true&bg_color=161B22&title_color=A855F7&icon_color=9333EA&text_color=E5E7EB" alt="Estadísticas de GitHub de edwardytb" />
+  </a>
+  <a href="https://github.com/edwardytb">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=edwardytb&layout=compact&hide_border=true&bg_color=161B22&title_color=A855F7&icon_color=9333EA&text_color=E5E7EB" alt="Lenguajes más usados" />
+  </a>
+</div>
 
 ---
 
