@@ -2,9 +2,9 @@
 
 🇺🇸 English | [🇪🇸 Español](README.es.md)
 
-**Minecraft Bedrock Add-On Maker, Full-Stack Developer & Founder of Advaria Studio from Guatemala 🇬🇹**
+**Minecraft Bedrock Add-On Maker, Developer & Founder of Advaria Studio**
 
-I build custom Minecraft Bedrock add-ons, Java & Bedrock server networks/gamemodes, event systems, and web tools for creators and communities across Latin America and worldwide.
+I build custom Minecraft Bedrock add-ons, Java & Bedrock server networks/gamemodes, event systems, and web tools for creators and communities.
 
 [![Advaria Studio](https://img.shields.io/badge/Advaria%20Studio-Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://advaria-studios.web.app)
 [![CurseForge](https://img.shields.io/badge/CurseForge-Add--Ons-1F2937?style=for-the-badge&logo=curseforge&logoColor=F16436)](https://www.curseforge.com/members/advaria_studio/projects)
@@ -30,16 +30,13 @@ I build custom Minecraft Bedrock add-ons, Java & Bedrock server networks/gamemod
 ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=339933)
 ![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
 ![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
+![JSON](https://img.shields.io/badge/JSON-161B22?style=for-the-badge&logo=json&logoColor=A855F7)
 ![Minecraft](https://img.shields.io/badge/Bedrock%20%26%20Java%20Servers-7C3AED?style=for-the-badge&logo=minecraft&logoColor=white)
 
----
+### 📚 Currently Learning
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=edwardytb&show_icons=true&bg_color=0D1117&title_color=A855F7&icon_color=9333EA&text_color=E5E7EB&border_color=3B0764" alt="edwardytb GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=edwardytb&layout=compact&bg_color=0D1117&title_color=A855F7&text_color=E5E7EB&border_color=3B0764" alt="Top Languages" />
-</div>
+![PHP](https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=777BB4)
+![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
 
 ---
 
