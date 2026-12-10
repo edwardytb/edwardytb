@@ -9,7 +9,7 @@ Hago add-ons para Minecraft Bedrock, configuro servidores Java y Bedrock, y creo
 [![Advaria Studio](https://img.shields.io/badge/Advaria%20Studio-Web-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://advaria-studios.web.app)
 [![CurseForge](https://img.shields.io/badge/CurseForge-Add--Ons-1F2937?style=for-the-badge&logo=curseforge&logoColor=F16436)](https://www.curseforge.com/members/advaria_studio/projects)
 [![YouTube](https://img.shields.io/badge/YouTube-edwardytb-1F2937?style=for-the-badge&logo=youtube&logoColor=FF0000)](https://youtube.com/@edwardytb)
-[![Seguidores en GitHub](https://img.shields.io/github/followers/edwardytb?label=Seguidores&style=for-the-badge&color=7C3AED&labelColor=161B22&logo=github&logoColor=white)](https://github.com/edwardytb)
+[![GitHub Followers](https://img.shields.io/github/followers/edwardytb?logo=github&style=for-the-badge&color=7C3AED&labelColor=161B22)](https://github.com/edwardytb)
 
 ---
 
@@ -31,12 +31,12 @@ Aún estoy estudiando, así que todavía no domino ninguno al 100%, pero estos s
 ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=339933)
 ![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
 ![JSON](https://img.shields.io/badge/JSON-161B22?style=for-the-badge&logo=json&logoColor=A855F7)
-![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
 
 ### 📚 Aprendiendo actualmente
 
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
+![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
 ![PHP](https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=777BB4)
 ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
 ![Firebase](https://img.shields.io/badge/Firebase-161B22?style=for-the-badge&logo=firebase&logoColor=FFCA28)
