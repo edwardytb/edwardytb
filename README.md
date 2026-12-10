@@ -1,4 +1,4 @@
-# Hey, I'm Edward (`edwardytb`) 👋
+# Hey, I'm `edwardytb` 👋
 
 🇺🇸 English | [🇪🇸 Español](README.es.md)
 
