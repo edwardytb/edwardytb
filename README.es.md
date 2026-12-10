@@ -1,4 +1,4 @@
-# ¡Hola, soy Edward (`edwardytb`)! 👋
+# ¡Hola, soy Edward (`edwardytb`)! ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
 
 [🇺🇸 English](README.md) | 🇪🇸 Español
 
@@ -32,10 +32,10 @@ Aún estoy estudiando, así que todavía no domino ninguno al 100%, pero estos s
 ![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
 ![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
 ![JSON](https://img.shields.io/badge/JSON-161B22?style=for-the-badge&logo=json&logoColor=A855F7)
+![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
 
 ### 📚 Aprendiendo actualmente
 
-![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
 ![PHP](https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=777BB4)
 ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
 ![Firebase](https://img.shields.io/badge/Firebase-161B22?style=for-the-badge&logo=firebase&logoColor=FFCA28)
@@ -54,5 +54,5 @@ Aún estoy estudiando, así que todavía no domino ninguno al 100%, pero estos s
 
 * **Discord personal:** `edwardytb`
 * **YouTube:** [youtube.com/@edwardytb](https://youtube.com/@edwardytb)
-* **Advaria Studio WhatsApp:** [wa.me/50251033027](https://wa.me/50251033027)
+* **WhatsApp de Advaria Studio:** [wa.me/50251033027](https://wa.me/50251033027)
 * **Advaria Studio:** [advaria-studios.web.app](https://advaria-studios.web.app) · [CurseForge](https://www.curseforge.com/members/advaria_studio/projects)
