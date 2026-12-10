@@ -2,9 +2,9 @@
 
 [🇺🇸 English](README.md) | 🇪🇸 Español
 
-**Addon Maker de Minecraft Bedrock, Desarrollador y Fundador de Advaria Studio**
+**Addon Maker de Minecraft Bedrock y Owner de Advaria Studio**
 
-Hago add-ons a medida para Minecraft Bedrock, configuro servidores Java y Bedrock, y creo herramientas web para creadores y dueños de servidores.
+Hago add-ons para Minecraft Bedrock, configuro servidores Java y Bedrock, y creo herramientas web para creadores y servidores.
 
 [![Advaria Studio](https://img.shields.io/badge/Advaria%20Studio-Web-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://advaria-studios.web.app)
 [![CurseForge](https://img.shields.io/badge/CurseForge-Add--Ons-1F2937?style=for-the-badge&logo=curseforge&logoColor=F16436)](https://www.curseforge.com/members/advaria_studio/projects)
@@ -14,16 +14,16 @@ Hago add-ons a medida para Minecraft Bedrock, configuro servidores Java y Bedroc
 
 ## 🧩 Lo que hago
 
-* **Addon Maker para Creadores y Studios:** Desarrollo add-ons personalizados de Bedrock, mecánicas y ajustes de interfaz para creadores de contenido, otros studios y proyectos de terceros.
-* **Servidores Java y Bedrock:** Configuración de networks, proxies cross-play (Geyser / Floodgate) y modalidades.
-* **Advaria Studio (*"Del pueblo y para el pueblo"*):** Fundador y desarrollador detrás de eventos, add-ons y proyectos pensados para la comunidad de Bedrock.
-* **Herramientas Web:** Páginas y utilidades para facilitar la configuración de servidores, como [Geyser_menus](https://github.com/edwardytb/Geyser_menus) y [custom_skulls](https://github.com/edwardytb/custom_skulls).
+* **Add-ons para Creadores y Studios:** Hago add-ons de Bedrock a medida para creadores de contenido, otros studios y proyectos externos.
+* **Servidores Java y Bedrock:** Configuración de networks, cross-play con Geyser/Floodgate y armado de modalidades.
+* **Advaria Studio (*"Del pueblo y para el pueblo"*):** Owner y desarrollador detrás de eventos, add-ons y proyectos para Bedrock.
+* **Herramientas Web:** Páginas útiles para dueños de servidores como [Geyser_menus](https://github.com/edwardytb/Geyser_menus) y [custom_skulls](https://github.com/edwardytb/custom_skulls).
 
 ---
 
-## 🛠️ Tecnologías que manejo
+## 🛠️ Lenguajes que manejo
 
-Sigo estudiando y aprendiendo todos los días, así que no me considero experto en todo, pero estos son los lenguajes y herramientas que uso en mis proyectos:
+Aún estoy estudiando, así que todavía no domino ninguno al 100%, pero estos son los que manejo en mis proyectos:
 
 ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=1572B6)
@@ -32,7 +32,6 @@ Sigo estudiando y aprendiendo todos los días, así que no me considero experto 
 ![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
 ![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
 ![JSON](https://img.shields.io/badge/JSON-161B22?style=for-the-badge&logo=json&logoColor=A855F7)
-![Minecraft](https://img.shields.io/badge/Servidores%20Bedrock%20%26%20Java-7C3AED?style=for-the-badge&logo=minecraft&logoColor=white)
 
 ### 📚 Aprendiendo actualmente
 
